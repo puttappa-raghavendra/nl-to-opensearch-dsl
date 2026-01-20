@@ -1,0 +1,339 @@
+# Training Configuration
+# Edit this file to add new intents, entities, and domain-specific patterns
+# Then run: python training/generate_and_train.py
+
+# =============================================================================
+# INTENT CLASSIFICATION
+# =============================================================================
+intents:
+  SEARCH:
+    description: "Search/list/show resources matching criteria"
+    templates:
+      - "show {resource} which are {status}"
+      - "show all {resource}"
+      - "show {resource} with tag {tag}"
+      - "show {resource} with {status} status"
+      - "list {resource} which are {status}"
+      - "list all {resource}"
+      - "list {resource} with tag {tag}"
+      - "find {resource} with status {status}"
+      - "find all {status} {resource}"
+      - "get {resource} in {status} state"
+      - "get all {resource} with tag {tag}"
+      - "display {resource} that are {status}"
+      - "fetch {resource} with {status} status"
+      - "{resource} which are {status}"
+      - "{resource} with tag {tag}"
+      - "{resource} in {status} state"
+      - "all {resource} with tag {tag} and {tag2}"
+      - "{resource} with tag {tag} and tag {tag2}"
+      - "{resource} which are {status} or {status2}"
+      - "{resource} with status {status} and tag {tag}"
+      - "show {resource} which are not {status}"
+      - "{resource} that are not {status}"
+      - "{resource} with {field} greater than {number}"
+      - "{resource} with {field} less than {number}"
+      - "{resource} where {field} > {number}"
+      - "{resource} where {field} < {number}"
+
+  COUNT:
+    description: "Count resources matching criteria"
+    templates:
+      - "how many {resource} are {status}"
+      - "how many {resource} are in {status} state"
+      - "count {resource} with status {status}"
+      - "count all {resource}"
+      - "count {resource} with tag {tag}"
+      - "number of {resource} that are {status}"
+      - "total {resource} in {status} state"
+      - "how many {resource} are {status} in last {time}"
+      - "count {resource} {status} in past {time}"
+      - "how many {resource} have tag {tag}"
+      - "how many {resource} and {resource2} are {status}"
+      - "count {resource} which are not {status}"
+      - "how many {resource} with {field} greater than {number}"
+
+  AGGREGATE:
+    description: "Aggregate/group resources by field"
+    templates:
+      - "count {resource} by status"
+      - "group {resource} by status"
+      - "{resource} by status"
+      - "breakdown of {resource} status"
+      - "distribution of {resource} by {field}"
+      - "aggregate {resource} by {field}"
+      - "show {resource} grouped by status"
+      - "{resource} status distribution"
+      - "how are {resource} distributed by status"
+
+  STATUS:
+    description: "Get status of specific resource"
+    templates:
+      - "what's the status of {resource} {id}"
+      - "status of {resource} {id}"
+      - "check {resource} {id}"
+      - "is {resource} {id} running"
+      - "is {resource} {id} {status}"
+      - "what is the state of {resource} {id}"
+      - "show status of {resource} {id}"
+      - "get status of {resource} {id}"
+
+# =============================================================================
+# ENTITY EXTRACTION (NER)
+# =============================================================================
+# Templates use {value:ENTITY_TYPE} format for labeling
+ner_templates:
+  # Simple patterns
+  - "show {vms:RESOURCE_TYPE} which are {running:STATUS}"
+  - "show {virtual machines:RESOURCE_TYPE} which are {failed:STATUS}"
+  - "list {deployments:RESOURCE_TYPE} with {stopped:STATUS} status"
+  - "find {vms:RESOURCE_TYPE} that are {active:STATUS}"
+  
+  # Multiple entities with AND
+  - "{vms:RESOURCE_TYPE} with tag {ABC:TAG} {and:BOOL_OP} tag {CDE:TAG}"
+  - "show {deployments:RESOURCE_TYPE} with tag {PROD:TAG} {and:BOOL_OP} {DEV:TAG}"
+  - "{virtual machines:RESOURCE_TYPE} {with:BOOL_OP} tag {TEST:TAG} {and:BOOL_OP} tag {STAGING:TAG}"
+  
+  # Multiple entities with OR
+  - "{vms:RESOURCE_TYPE} in {running:STATUS} {or:BOOL_OP} {failed:STATUS} state"
+  - "show {deployments:RESOURCE_TYPE} which are {active:STATUS} {or:BOOL_OP} {stopped:STATUS}"
+  - "{vms:RESOURCE_TYPE} with {running:STATUS} {or:BOOL_OP} {terminated:STATUS} status"
+  
+  # NOT operator
+  - "{vms:RESOURCE_TYPE} which are {not:BOOL_OP} {failed:STATUS}"
+  - "show {deployments:RESOURCE_TYPE} {not:BOOL_OP} in {error:STATUS} state"
+  - "{virtual machines:RESOURCE_TYPE} {except:BOOL_OP} {stopped:STATUS}"
+  - "{vms:RESOURCE_TYPE} {without:BOOL_OP} tag {TEST:TAG}"
+  
+  # Comparison operators
+  - "{vms:RESOURCE_TYPE} with {cpu:FIELD_NAME} {greater than:COMP_OP} {80:NUMBER}"
+  - "{deployments:RESOURCE_TYPE} with {memory:FIELD_NAME} {less than:COMP_OP} {1000:NUMBER}"
+  - "{vms:RESOURCE_TYPE} where {disk:FIELD_NAME} {>:COMP_OP} {50:NUMBER}"
+  - "{virtual machines:RESOURCE_TYPE} with {uptime:FIELD_NAME} {<:COMP_OP} {100:NUMBER}"
+  
+  # NEQ operator
+  - "{vms:RESOURCE_TYPE} with status {!=:COMP_OP} {failed:STATUS}"
+  - "{deployments:RESOURCE_TYPE} where status {not equal to:COMP_OP} {running:STATUS}"
+  
+  # Time ranges
+  - "{vms:RESOURCE_TYPE} {failed:STATUS} in {last 1h:TIME_RANGE}"
+  - "show {deployments:RESOURCE_TYPE} {running:STATUS} in {past 24h:TIME_RANGE}"
+  - "{vms:RESOURCE_TYPE} with {error:STATUS} status in {last 30 minutes:TIME_RANGE}"
+  
+  # Count queries
+  - "how many {vms:RESOURCE_TYPE} are {failed:STATUS}"
+  - "count {deployments:RESOURCE_TYPE} with {running:STATUS} status"
+  - "number of {virtual machines:RESOURCE_TYPE} in {stopped:STATUS} state"
+  - "how many {vms:RESOURCE_TYPE} {and:BOOL_OP} {deployments:RESOURCE_TYPE} are {failed:STATUS}"
+  
+  # Complex multi-condition
+  - "{vms:RESOURCE_TYPE} with tag {ABC:TAG} {and:BOOL_OP} {not:BOOL_OP} tag {XYZ:TAG}"
+  - "{deployments:RESOURCE_TYPE} which are {running:STATUS} {and:BOOL_OP} have tag {PROD:TAG}"
+  - "{vms:RESOURCE_TYPE} with {cpu:FIELD_NAME} {>:COMP_OP} {80:NUMBER} {and:BOOL_OP} {memory:FIELD_NAME} {<:COMP_OP} {1000:NUMBER}"
+  
+  # Status queries
+  - "what's the status of {vm:RESOURCE_TYPE} {ZYAS-s:RESOURCE_ID}"
+  - "check {deployment:RESOURCE_TYPE} {prod-001:RESOURCE_ID}"
+  - "is {vm:RESOURCE_TYPE} {test-123:RESOURCE_ID} {running:STATUS}"
+  
+  # Aggregation
+  - "count {vms:RESOURCE_TYPE} by {status:FIELD_NAME}"
+  - "group {deployments:RESOURCE_TYPE} by {status:FIELD_NAME}"
+
+# =============================================================================
+# VALUE SUBSTITUTIONS
+# =============================================================================
+# These values are randomly substituted into templates during data generation
+substitutions:
+  # Resource types
+  resource:
+    - "vms"
+    - "virtual machines"
+    - "deployments"
+    - "cloudify deployments"
+  resource2:
+    - "deployments"
+    - "vms"
+  
+  # Status values
+  status:
+    - "running"
+    - "failed"
+    - "stopped"
+    - "active"
+    - "error"
+    - "terminated"
+  status2:
+    - "failed"
+    - "stopped"
+    - "running"
+  
+  # Tags
+  tag:
+    - "ABC"
+    - "PROD"
+    - "DEV"
+    - "TEST"
+    - "STAGING"
+    - "CDE"
+  tag2:
+    - "XYZ"
+    - "QA"
+    - "UAT"
+    - "BACKUP"
+  
+  # Fields
+  field:
+    - "cpu"
+    - "memory"
+    - "disk"
+    - "uptime"
+  
+  # Numbers
+  number:
+    - "50"
+    - "80"
+    - "100"
+    - "1000"
+    - "90"
+  
+  # Time expressions
+  time:
+    - "1h"
+    - "1 hour"
+    - "2 hours"
+    - "30 minutes"
+    - "1 day"
+    - "24h"
+  
+  # Resource IDs
+  id:
+    - "ZYAS-s"
+    - "vm-123"
+    - "deploy-abc"
+    - "prod-001"
+    - "test-vm-1"
+
+# =============================================================================
+# ENTITY VALUE VARIATIONS (for NER data augmentation)
+# =============================================================================
+entity_variations:
+  RESOURCE_TYPE:
+    - ["vms", "vms"]
+    - ["vm", "vm"]
+    - ["virtual machines", "virtual machines"]
+    - ["virtual machine", "virtual machine"]
+    - ["deployments", "deployments"]
+    - ["deployment", "deployment"]
+    - ["cloudify deployments", "cloudify deployments"]
+    - ["cloudify", "cloudify"]
+  
+  STATUS:
+    - ["running", "running"]
+    - ["failed", "failed"]
+    - ["stopped", "stopped"]
+    - ["active", "active"]
+    - ["error", "error"]
+    - ["terminated", "terminated"]
+    - ["crashed", "crashed"]
+    - ["up", "up"]
+    - ["down", "down"]
+  
+  TAG:
+    - ["ABC", "ABC"]
+    - ["CDE", "CDE"]
+    - ["PROD", "PROD"]
+    - ["DEV", "DEV"]
+    - ["TEST", "TEST"]
+    - ["STAGING", "STAGING"]
+    - ["QA", "QA"]
+    - ["UAT", "UAT"]
+    - ["BACKUP", "BACKUP"]
+    - ["MAIN", "MAIN"]
+  
+  BOOL_OP:
+    - ["and", "and"]
+    - ["with", "with"]
+    - ["also", "also"]
+    - ["or", "or"]
+    - ["not", "not"]
+    - ["except", "except"]
+    - ["excluding", "excluding"]
+    - ["without", "without"]
+  
+  COMP_OP:
+    - ["greater than", "greater than"]
+    - ["more than", "more than"]
+    - [">", ">"]
+    - ["above", "above"]
+    - ["less than", "less than"]
+    - ["fewer than", "fewer than"]
+    - ["<", "<"]
+    - ["below", "below"]
+    - [">=", ">="]
+    - ["at least", "at least"]
+    - ["<=", "<="]
+    - ["at most", "at most"]
+    - ["!=", "!="]
+    - ["not equal to", "not equal to"]
+    - ["isn't", "isn't"]
+  
+  FIELD_NAME:
+    - ["cpu", "cpu"]
+    - ["memory", "memory"]
+    - ["mem", "mem"]
+    - ["disk", "disk"]
+    - ["uptime", "uptime"]
+    - ["storage", "storage"]
+  
+  NUMBER:
+    - ["50", "50"]
+    - ["80", "80"]
+    - ["100", "100"]
+    - ["90", "90"]
+    - ["1000", "1000"]
+    - ["500", "500"]
+    - ["200", "200"]
+  
+  TIME_RANGE:
+    - ["last 1h", "last 1h"]
+    - ["last 2h", "last 2h"]
+    - ["past 24h", "past 24h"]
+    - ["last 1 hour", "last 1 hour"]
+    - ["last 30 minutes", "last 30 minutes"]
+    - ["last 1 day", "last 1 day"]
+    - ["yesterday", "yesterday"]
+  
+  RESOURCE_ID:
+    - ["ZYAS-s", "ZYAS-s"]
+    - ["vm-123", "vm-123"]
+    - ["prod-001", "prod-001"]
+    - ["test-123", "test-123"]
+    - ["deploy-abc", "deploy-abc"]
+
+# =============================================================================
+# TRAINING PARAMETERS
+# =============================================================================
+training:
+  # Base model from HuggingFace
+  base_model: "prajjwal1/bert-tiny"
+  
+  # Data generation
+  intent_examples: 10000
+  ner_examples: 20000
+  ner_variations_per_template: 20
+
+  # Training hyperparameters
+  epochs: 10
+  batch_size_intent: 32
+  batch_size_ner: 16
+  learning_rate: 0.00005
+  
+  # Output paths
+  data_dir: "data"
+  models_dir: "models"
+  onnx_dir: "models/onnx"
+  
+  # Export settings
+  quantize: true
+  max_seq_length: 128

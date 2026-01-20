@@ -1,0 +1,21 @@
+[
+  "O",
+  "B-BOOL_OP",
+  "B-COMP_OP",
+  "B-FIELD_NAME",
+  "B-NUMBER",
+  "B-RESOURCE_ID",
+  "B-RESOURCE_TYPE",
+  "B-STATUS",
+  "B-TAG",
+  "B-TIME_RANGE",
+  "I-BOOL_OP",
+  "I-COMP_OP",
+  "I-FIELD_NAME",
+  "I-NUMBER",
+  "I-RESOURCE_ID",
+  "I-RESOURCE_TYPE",
+  "I-STATUS",
+  "I-TAG",
+  "I-TIME_RANGE"
+]

@@ -1,0 +1,127 @@
+# OpenSearch Schema Configuration
+# Defines resource types, field mappings, and value aliases
+
+resource_types:
+  vm:
+    index: "vms-*"
+    aliases:
+      - "vm"
+      - "vms"
+      - "virtual machine"
+      - "virtual machines"
+    fields:
+      status: "vm.status"
+      tags: "vm.tags"
+      name: "vm.name"
+      id: "vm.id"
+      cpu: "vm.cpu"
+      memory: "vm.memory"
+      disk: "vm.disk"
+      uptime: "vm.uptime"
+      created: "@timestamp"
+      
+  deployment:
+    index: "deployments-*"
+    aliases:
+      - "deployment"
+      - "deployments"
+      - "cloudify deployment"
+      - "cloudify deployments"
+      - "cloudify"
+    fields:
+      status: "deployment.status"
+      tags: "deployment.tags"
+      name: "deployment.name"
+      id: "deployment.id"
+      created: "@timestamp"
+
+# Status value mappings (normalize variations to canonical values)
+status_mappings:
+  running:
+    - "running"
+    - "active"
+    - "up"
+    - "started"
+  failed:
+    - "failed"
+    - "error"
+    - "crashed"
+    - "failing"
+  stopped:
+    - "stopped"
+    - "terminated"
+    - "down"
+    - "halted"
+  pending:
+    - "pending"
+    - "starting"
+    - "initializing"
+
+# Boolean operator mappings
+bool_operators:
+  AND:
+    - "and"
+    - "with"
+    - "also"
+    - "having"
+  OR:
+    - "or"
+  NOT:
+    - "not"
+    - "except"
+    - "excluding"
+    - "without"
+
+# Comparison operator mappings
+comparison_operators:
+  EQ:
+    - "="
+    - "equal"
+    - "equals"
+    - "is"
+    - "are"
+  NEQ:
+    - "!="
+    - "not equal"
+    - "not equal to"
+    - "isn't"
+    - "aren't"
+    - "is not"
+    - "are not"
+  GT:
+    - ">"
+    - "greater than"
+    - "more than"
+    - "above"
+    - "exceeds"
+  LT:
+    - "<"
+    - "less than"
+    - "fewer than"
+    - "below"
+    - "under"
+  GTE:
+    - ">="
+    - "at least"
+    - "greater than or equal"
+    - "minimum"
+  LTE:
+    - "<="
+    - "at most"
+    - "less than or equal"
+    - "maximum"
+
+# Time range patterns
+time_patterns:
+  - pattern: "last (\\d+)\\s*(h|hr|hour|hours)"
+    format: "now-{value}h"
+  - pattern: "last (\\d+)\\s*(m|min|minute|minutes)"
+    format: "now-{value}m"
+  - pattern: "last (\\d+)\\s*(d|day|days)"
+    format: "now-{value}d"
+  - pattern: "past (\\d+)\\s*(h|hr|hour|hours)"
+    format: "now-{value}h"
+  - pattern: "yesterday"
+    format: "now-1d"
+  - pattern: "today"
+    format: "now/d"

@@ -1,0 +1,70 @@
+# Intent Classification Configuration
+
+intents:
+  SEARCH:
+    description: "Search/list/show resources matching criteria"
+    keywords:
+      - "show"
+      - "list"
+      - "find"
+      - "get"
+      - "display"
+      - "fetch"
+      - "all"
+      - "which"
+    examples:
+      - "show vms which are running"
+      - "list all deployments"
+      - "find vms with tag ABC"
+      - "get failed deployments"
+      
+  COUNT:
+    description: "Count resources matching criteria"
+    keywords:
+      - "how many"
+      - "count"
+      - "number of"
+      - "total"
+    examples:
+      - "how many vms are failed"
+      - "count deployments in running state"
+      - "number of vms with tag PROD"
+      
+  AGGREGATE:
+    description: "Aggregate/group resources by field"
+    keywords:
+      - "group by"
+      - "aggregate"
+      - "breakdown"
+      - "distribution"
+      - "by status"
+      - "by tag"
+    examples:
+      - "count vms by status"
+      - "group deployments by tag"
+      - "breakdown of vm status"
+      
+  STATUS:
+    description: "Get status of specific resource"
+    keywords:
+      - "what's the status"
+      - "status of"
+      - "check"
+      - "is it running"
+    examples:
+      - "what's the status of vm ZYAS-s"
+      - "check deployment ABC"
+      - "is vm XYZ running"
+
+# Label mapping for model training
+label2id:
+  SEARCH: 0
+  COUNT: 1
+  AGGREGATE: 2
+  STATUS: 3
+
+id2label:
+  0: SEARCH
+  1: COUNT
+  2: AGGREGATE
+  3: STATUS

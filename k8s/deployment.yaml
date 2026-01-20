@@ -1,0 +1,75 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: nlp-query-service
+  labels:
+    app: nlp-query
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: nlp-query
+  template:
+    metadata:
+      labels:
+        app: nlp-query
+    spec:
+      containers:
+      - name: nlp-query
+        image: nlp-opensearch-query:latest
+        ports:
+        - containerPort: 8080
+        resources:
+          requests:
+            memory: "64Mi"
+            cpu: "100m"
+          limits:
+            memory: "128Mi"
+            cpu: "500m"
+        env:
+        - name: NLP_CONFIG_DIR
+          value: "/app/config"
+        - name: NLP_MODELS_DIR
+          value: "/app/models/onnx"
+        - name: NLP_PORT
+          value: "8080"
+        - name: NLP_WORKERS
+          value: "1"
+        livenessProbe:
+          httpGet:
+            path: /health
+            port: 8080
+          initialDelaySeconds: 5
+          periodSeconds: 30
+        readinessProbe:
+          httpGet:
+            path: /health
+            port: 8080
+          initialDelaySeconds: 3
+          periodSeconds: 10
+        volumeMounts:
+        - name: models
+          mountPath: /app/models/onnx
+          readOnly: true
+        - name: config
+          mountPath: /app/config
+          readOnly: true
+      volumes:
+      - name: models
+        configMap:
+          name: nlp-models
+      - name: config
+        configMap:
+          name: nlp-config
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: nlp-query-service
+spec:
+  selector:
+    app: nlp-query
+  ports:
+  - port: 8080
+    targetPort: 8080
+  type: ClusterIP

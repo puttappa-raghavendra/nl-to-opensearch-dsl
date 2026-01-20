@@ -1,0 +1,104 @@
+# Example: Adding NLP Query as a sidecar to an existing deployment
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: my-application
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: my-application
+  template:
+    metadata:
+      labels:
+        app: my-application
+    spec:
+      containers:
+      # Main application container
+      - name: main-app
+        image: my-application:latest
+        ports:
+        - containerPort: 3000
+        env:
+        # Point to the sidecar for NLP queries
+        - name: NLP_SERVICE_URL
+          value: "http://localhost:8080"
+      
+      # NLP Query sidecar
+      - name: nlp-query-sidecar
+        image: nlp-opensearch-query:latest
+        ports:
+        - containerPort: 8080
+        resources:
+          requests:
+            memory: "64Mi"
+            cpu: "100m"
+          limits:
+            memory: "128Mi"
+            cpu: "500m"
+        env:
+        - name: NLP_CONFIG_DIR
+          value: "/app/config"
+        - name: NLP_MODELS_DIR
+          value: "/app/models/onnx"
+        livenessProbe:
+          httpGet:
+            path: /health
+            port: 8080
+          initialDelaySeconds: 5
+          periodSeconds: 30
+        volumeMounts:
+        - name: nlp-models
+          mountPath: /app/models/onnx
+          readOnly: true
+        - name: nlp-config
+          mountPath: /app/config
+          readOnly: true
+      
+      volumes:
+      - name: nlp-models
+        emptyDir: {}  # In production, use ConfigMap, PVC, or init container
+      - name: nlp-config
+        configMap:
+          name: nlp-config
+---
+# ConfigMap for NLP configuration
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: nlp-config
+data:
+  schema.yaml: |
+    resource_types:
+      vm:
+        index: "vms-*"
+        aliases: ["vm", "vms", "virtual machine"]
+        fields:
+          status: "vm.status"
+          tags: "vm.tags"
+      deployment:
+        index: "deployments-*"
+        aliases: ["deployment", "deployments"]
+        fields:
+          status: "deployment.status"
+          tags: "deployment.tags"
+    status_mappings:
+      running: ["running", "active", "up"]
+      failed: ["failed", "error", "crashed"]
+      stopped: ["stopped", "terminated", "down"]
+  
+  intents.yaml: |
+    intents:
+      SEARCH:
+        keywords: ["show", "list", "find", "get"]
+      COUNT:
+        keywords: ["how many", "count", "number of"]
+      AGGREGATE:
+        keywords: ["group by", "aggregate", "by status"]
+      STATUS:
+        keywords: ["what's the status", "status of"]
+    label2id:
+      SEARCH: 0
+      COUNT: 1
+      AGGREGATE: 2
+      STATUS: 3

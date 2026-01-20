@@ -1,0 +1,1000 @@
+{"text": "breakdown of virtual machines status", "label": "AGGREGATE"}
+{"text": "cloudify deployments with cpu less than 80", "label": "SEARCH"}
+{"text": "show status of vms deploy-abc", "label": "STATUS"}
+{"text": "what's the status of virtual machines prod-001", "label": "STATUS"}
+{"text": "how many cloudify deployments are in stopped state", "label": "COUNT"}
+{"text": "how are cloudify deployments distributed by status", "label": "AGGREGATE"}
+{"text": "total vms in terminated state", "label": "COUNT"}
+{"text": "list vms with tag ABC", "label": "SEARCH"}
+{"text": "number of vms that are running", "label": "COUNT"}
+{"text": "virtual machines with disk less than 1000", "label": "SEARCH"}
+{"text": "how many virtual machines with uptime greater than 100", "label": "COUNT"}
+{"text": "how many cloudify deployments are running in last 24h", "label": "COUNT"}
+{"text": "fetch deployments with active status", "label": "SEARCH"}
+{"text": "list vms which are error", "label": "SEARCH"}
+{"text": "count all vms", "label": "COUNT"}
+{"text": "virtual machines status distribution", "label": "AGGREGATE"}
+{"text": "deployments with tag PROD and tag BACKUP", "label": "SEARCH"}
+{"text": "deployments with cpu greater than 100", "label": "SEARCH"}
+{"text": "display deployments that are failed", "label": "SEARCH"}
+{"text": "check vms deploy-abc", "label": "STATUS"}
+{"text": "virtual machines by status", "label": "AGGREGATE"}
+{"text": "check virtual machines test-vm-1", "label": "STATUS"}
+{"text": "deployments in running state", "label": "SEARCH"}
+{"text": "find all failed cloudify deployments", "label": "SEARCH"}
+{"text": "is deployments deploy-abc stopped", "label": "STATUS"}
+{"text": "group cloudify deployments by status", "label": "AGGREGATE"}
+{"text": "how many cloudify deployments are failed", "label": "COUNT"}
+{"text": "cloudify deployments by status", "label": "AGGREGATE"}
+{"text": "count virtual machines by status", "label": "AGGREGATE"}
+{"text": "status of deployments deploy-abc", "label": "STATUS"}
+{"text": "aggregate cloudify deployments by cpu", "label": "AGGREGATE"}
+{"text": "how many cloudify deployments are stopped", "label": "COUNT"}
+{"text": "how many deployments are running in last 1 hour", "label": "COUNT"}
+{"text": "list all vms", "label": "SEARCH"}
+{"text": "count vms by status", "label": "AGGREGATE"}
+{"text": "is vms ZYAS-s running", "label": "STATUS"}
+{"text": "cloudify deployments that are not active", "label": "SEARCH"}
+{"text": "count vms which are not stopped", "label": "COUNT"}
+{"text": "find cloudify deployments with status error", "label": "SEARCH"}
+{"text": "show deployments grouped by status", "label": "AGGREGATE"}
+{"text": "number of virtual machines that are stopped", "label": "COUNT"}
+{"text": "group deployments by status", "label": "AGGREGATE"}
+{"text": "count vms with tag PROD", "label": "COUNT"}
+{"text": "vms that are not active", "label": "SEARCH"}
+{"text": "what is the state of virtual machines deploy-abc", "label": "STATUS"}
+{"text": "get virtual machines in failed state", "label": "SEARCH"}
+{"text": "show status of vms deploy-abc", "label": "STATUS"}
+{"text": "show deployments with tag STAGING", "label": "SEARCH"}
+{"text": "show vms grouped by status", "label": "AGGREGATE"}
+{"text": "count vms which are not terminated", "label": "COUNT"}
+{"text": "get status of deployments prod-001", "label": "STATUS"}
+{"text": "get status of vms vm-123", "label": "STATUS"}
+{"text": "deployments with tag CDE and tag UAT", "label": "SEARCH"}
+{"text": "status of cloudify deployments ZYAS-s", "label": "STATUS"}
+{"text": "what's the status of vms deploy-abc", "label": "STATUS"}
+{"text": "show deployments grouped by status", "label": "AGGREGATE"}
+{"text": "get virtual machines in running state", "label": "SEARCH"}
+{"text": "what's the status of deployments ZYAS-s", "label": "STATUS"}
+{"text": "check deployments deploy-abc", "label": "STATUS"}
+{"text": "find cloudify deployments with status terminated", "label": "SEARCH"}
+{"text": "status of virtual machines prod-001", "label": "STATUS"}
+{"text": "count virtual machines with status error", "label": "COUNT"}
+{"text": "virtual machines with tag DEV and tag UAT", "label": "SEARCH"}
+{"text": "what's the status of deployments test-vm-1", "label": "STATUS"}
+{"text": "what's the status of deployments test-vm-1", "label": "STATUS"}
+{"text": "status of virtual machines test-vm-1", "label": "STATUS"}
+{"text": "find virtual machines with status terminated", "label": "SEARCH"}
+{"text": "show status of vms prod-001", "label": "STATUS"}
+{"text": "show vms with error status", "label": "SEARCH"}
+{"text": "status of cloudify deployments vm-123", "label": "STATUS"}
+{"text": "show vms grouped by status", "label": "AGGREGATE"}
+{"text": "cloudify deployments that are not error", "label": "SEARCH"}
+{"text": "list cloudify deployments which are terminated", "label": "SEARCH"}
+{"text": "count cloudify deployments which are not failed", "label": "COUNT"}
+{"text": "get virtual machines in active state", "label": "SEARCH"}
+{"text": "is virtual machines ZYAS-s active", "label": "STATUS"}
+{"text": "virtual machines by status", "label": "AGGREGATE"}
+{"text": "vms which are terminated or failed", "label": "SEARCH"}
+{"text": "how are vms distributed by status", "label": "AGGREGATE"}
+{"text": "vms with tag TEST and tag UAT", "label": "SEARCH"}
+{"text": "group deployments by status", "label": "AGGREGATE"}
+{"text": "check cloudify deployments prod-001", "label": "STATUS"}
+{"text": "total virtual machines in error state", "label": "COUNT"}
+{"text": "total deployments in running state", "label": "COUNT"}
+{"text": "number of virtual machines that are running", "label": "COUNT"}
+{"text": "show vms which are active", "label": "SEARCH"}
+{"text": "virtual machines by status", "label": "AGGREGATE"}
+{"text": "find all failed cloudify deployments", "label": "SEARCH"}
+{"text": "cloudify deployments with tag TEST and tag QA", "label": "SEARCH"}
+{"text": "all deployments with tag DEV and XYZ", "label": "SEARCH"}
+{"text": "deployments with status stopped and tag DEV", "label": "SEARCH"}
+{"text": "is vms vm-123 active", "label": "STATUS"}
+{"text": "deployments with disk less than 90", "label": "SEARCH"}
+{"text": "aggregate deployments by uptime", "label": "AGGREGATE"}
+{"text": "status of deployments deploy-abc", "label": "STATUS"}
+{"text": "get all cloudify deployments with tag PROD", "label": "SEARCH"}
+{"text": "count all virtual machines", "label": "COUNT"}
+{"text": "check deployments ZYAS-s", "label": "STATUS"}
+{"text": "is deployments test-vm-1 running", "label": "STATUS"}
+{"text": "how many cloudify deployments are failed in last 24h", "label": "COUNT"}
+{"text": "what is the state of deployments prod-001", "label": "STATUS"}
+{"text": "get all deployments with tag DEV", "label": "SEARCH"}
+{"text": "distribution of deployments by disk", "label": "AGGREGATE"}
+{"text": "virtual machines with tag ABC and tag BACKUP", "label": "SEARCH"}
+{"text": "count deployments by status", "label": "AGGREGATE"}
+{"text": "virtual machines with tag DEV", "label": "SEARCH"}
+{"text": "aggregate deployments by memory", "label": "AGGREGATE"}
+{"text": "show vms which are failed", "label": "SEARCH"}
+{"text": "status of vms prod-001", "label": "STATUS"}
+{"text": "number of cloudify deployments that are terminated", "label": "COUNT"}
+{"text": "is deployments vm-123 failed", "label": "STATUS"}
+{"text": "group virtual machines by status", "label": "AGGREGATE"}
+{"text": "status of deployments test-vm-1", "label": "STATUS"}
+{"text": "check deployments ZYAS-s", "label": "STATUS"}
+{"text": "get status of vms ZYAS-s", "label": "STATUS"}
+{"text": "virtual machines by status", "label": "AGGREGATE"}
+{"text": "cloudify deployments status distribution", "label": "AGGREGATE"}
+{"text": "virtual machines in error state", "label": "SEARCH"}
+{"text": "distribution of virtual machines by disk", "label": "AGGREGATE"}
+{"text": "deployments by status", "label": "AGGREGATE"}
+{"text": "check virtual machines ZYAS-s", "label": "STATUS"}
+{"text": "count all deployments", "label": "COUNT"}
+{"text": "get status of vms test-vm-1", "label": "STATUS"}
+{"text": "check virtual machines test-vm-1", "label": "STATUS"}
+{"text": "count vms with status active", "label": "COUNT"}
+{"text": "count deployments with tag TEST", "label": "COUNT"}
+{"text": "deployments by status", "label": "AGGREGATE"}
+{"text": "cloudify deployments by status", "label": "AGGREGATE"}
+{"text": "show vms which are active", "label": "SEARCH"}
+{"text": "show cloudify deployments with tag DEV", "label": "SEARCH"}
+{"text": "distribution of deployments by cpu", "label": "AGGREGATE"}
+{"text": "deployments with cpu greater than 80", "label": "SEARCH"}
+{"text": "find virtual machines with status error", "label": "SEARCH"}
+{"text": "group vms by status", "label": "AGGREGATE"}
+{"text": "what is the state of deployments deploy-abc", "label": "STATUS"}
+{"text": "how many vms are failed", "label": "COUNT"}
+{"text": "how many vms are terminated", "label": "COUNT"}
+{"text": "virtual machines status distribution", "label": "AGGREGATE"}
+{"text": "breakdown of cloudify deployments status", "label": "AGGREGATE"}
+{"text": "is virtual machines ZYAS-s running", "label": "STATUS"}
+{"text": "how many deployments are in running state", "label": "COUNT"}
+{"text": "list deployments which are terminated", "label": "SEARCH"}
+{"text": "show status of vms deploy-abc", "label": "STATUS"}
+{"text": "count cloudify deployments which are not stopped", "label": "COUNT"}
+{"text": "show virtual machines with tag CDE", "label": "SEARCH"}
+{"text": "is vms deploy-abc running", "label": "STATUS"}
+{"text": "show status of deployments vm-123", "label": "STATUS"}
+{"text": "count vms error in past 2 hours", "label": "COUNT"}
+{"text": "how many deployments are error", "label": "COUNT"}
+{"text": "check vms deploy-abc", "label": "STATUS"}
+{"text": "is vms deploy-abc terminated", "label": "STATUS"}
+{"text": "count cloudify deployments running in past 30 minutes", "label": "COUNT"}
+{"text": "count vms by status", "label": "AGGREGATE"}
+{"text": "group vms by status", "label": "AGGREGATE"}
+{"text": "how many virtual machines are stopped", "label": "COUNT"}
+{"text": "status of virtual machines vm-123", "label": "STATUS"}
+{"text": "deployments with status active and tag CDE", "label": "SEARCH"}
+{"text": "vms with status running and tag DEV", "label": "SEARCH"}
+{"text": "vms status distribution", "label": "AGGREGATE"}
+{"text": "number of virtual machines that are error", "label": "COUNT"}
+{"text": "how many vms are in active state", "label": "COUNT"}
+{"text": "show status of cloudify deployments prod-001", "label": "STATUS"}
+{"text": "check deployments prod-001", "label": "STATUS"}
+{"text": "is virtual machines prod-001 running", "label": "STATUS"}
+{"text": "group vms by status", "label": "AGGREGATE"}
+{"text": "total cloudify deployments in active state", "label": "COUNT"}
+{"text": "breakdown of vms status", "label": "AGGREGATE"}
+{"text": "show virtual machines grouped by status", "label": "AGGREGATE"}
+{"text": "how are cloudify deployments distributed by status", "label": "AGGREGATE"}
+{"text": "get cloudify deployments in error state", "label": "SEARCH"}
+{"text": "how are deployments distributed by status", "label": "AGGREGATE"}
+{"text": "deployments status distribution", "label": "AGGREGATE"}
+{"text": "how many cloudify deployments and deployments are error", "label": "COUNT"}
+{"text": "vms with memory less than 90", "label": "SEARCH"}
+{"text": "show deployments with tag DEV", "label": "SEARCH"}
+{"text": "number of cloudify deployments that are terminated", "label": "COUNT"}
+{"text": "status of deployments prod-001", "label": "STATUS"}
+{"text": "show status of cloudify deployments deploy-abc", "label": "STATUS"}
+{"text": "aggregate deployments by disk", "label": "AGGREGATE"}
+{"text": "check vms ZYAS-s", "label": "STATUS"}
+{"text": "deployments which are stopped", "label": "SEARCH"}
+{"text": "vms in terminated state", "label": "SEARCH"}
+{"text": "count all virtual machines", "label": "COUNT"}
+{"text": "get all virtual machines with tag ABC", "label": "SEARCH"}
+{"text": "distribution of cloudify deployments by memory", "label": "AGGREGATE"}
+{"text": "cloudify deployments which are error", "label": "SEARCH"}
+{"text": "how many deployments are active", "label": "COUNT"}
+{"text": "show deployments grouped by status", "label": "AGGREGATE"}
+{"text": "how many virtual machines are failed in last 24h", "label": "COUNT"}
+{"text": "what is the state of virtual machines deploy-abc", "label": "STATUS"}
+{"text": "show deployments with active status", "label": "SEARCH"}
+{"text": "how many virtual machines with memory greater than 90", "label": "COUNT"}
+{"text": "display cloudify deployments that are terminated", "label": "SEARCH"}
+{"text": "display vms that are active", "label": "SEARCH"}
+{"text": "count all deployments", "label": "COUNT"}
+{"text": "how are virtual machines distributed by status", "label": "AGGREGATE"}
+{"text": "what is the state of virtual machines ZYAS-s", "label": "STATUS"}
+{"text": "display cloudify deployments that are stopped", "label": "SEARCH"}
+{"text": "find vms with status terminated", "label": "SEARCH"}
+{"text": "breakdown of deployments status", "label": "AGGREGATE"}
+{"text": "count all deployments", "label": "COUNT"}
+{"text": "how many deployments are terminated in last 24h", "label": "COUNT"}
+{"text": "breakdown of cloudify deployments status", "label": "AGGREGATE"}
+{"text": "breakdown of vms status", "label": "AGGREGATE"}
+{"text": "status of cloudify deployments deploy-abc", "label": "STATUS"}
+{"text": "show vms grouped by status", "label": "AGGREGATE"}
+{"text": "vms where cpu > 1000", "label": "SEARCH"}
+{"text": "get status of virtual machines vm-123", "label": "STATUS"}
+{"text": "how many deployments have tag TEST", "label": "COUNT"}
+{"text": "show virtual machines grouped by status", "label": "AGGREGATE"}
+{"text": "aggregate cloudify deployments by memory", "label": "AGGREGATE"}
+{"text": "aggregate virtual machines by uptime", "label": "AGGREGATE"}
+{"text": "count vms which are not stopped", "label": "COUNT"}
+{"text": "show vms with running status", "label": "SEARCH"}
+{"text": "cloudify deployments with disk greater than 1000", "label": "SEARCH"}
+{"text": "how many deployments have tag CDE", "label": "COUNT"}
+{"text": "is vms ZYAS-s stopped", "label": "STATUS"}
+{"text": "is vms test-vm-1 running", "label": "STATUS"}
+{"text": "all deployments with tag STAGING and XYZ", "label": "SEARCH"}
+{"text": "vms by status", "label": "AGGREGATE"}
+{"text": "deployments in running state", "label": "SEARCH"}
+{"text": "what is the state of cloudify deployments prod-001", "label": "STATUS"}
+{"text": "vms in terminated state", "label": "SEARCH"}
+{"text": "how many deployments are in error state", "label": "COUNT"}
+{"text": "is cloudify deployments test-vm-1 running", "label": "STATUS"}
+{"text": "show all cloudify deployments", "label": "SEARCH"}
+{"text": "all cloudify deployments with tag STAGING and BACKUP", "label": "SEARCH"}
+{"text": "status of deployments prod-001", "label": "STATUS"}
+{"text": "display deployments that are stopped", "label": "SEARCH"}
+{"text": "list cloudify deployments which are error", "label": "SEARCH"}
+{"text": "number of deployments that are running", "label": "COUNT"}
+{"text": "status of virtual machines test-vm-1", "label": "STATUS"}
+{"text": "how many deployments with uptime greater than 50", "label": "COUNT"}
+{"text": "aggregate cloudify deployments by uptime", "label": "AGGREGATE"}
+{"text": "how are deployments distributed by status", "label": "AGGREGATE"}
+{"text": "show cloudify deployments which are not error", "label": "SEARCH"}
+{"text": "get status of vms prod-001", "label": "STATUS"}
+{"text": "is cloudify deployments ZYAS-s running", "label": "STATUS"}
+{"text": "count cloudify deployments with status stopped", "label": "COUNT"}
+{"text": "aggregate virtual machines by disk", "label": "AGGREGATE"}
+{"text": "deployments where cpu > 90", "label": "SEARCH"}
+{"text": "vms status distribution", "label": "AGGREGATE"}
+{"text": "status of deployments prod-001", "label": "STATUS"}
+{"text": "virtual machines where uptime < 50", "label": "SEARCH"}
+{"text": "how many cloudify deployments are in failed state", "label": "COUNT"}
+{"text": "how many vms are in terminated state", "label": "COUNT"}
+{"text": "what's the status of vms deploy-abc", "label": "STATUS"}
+{"text": "is virtual machines ZYAS-s running", "label": "STATUS"}
+{"text": "what is the state of cloudify deployments deploy-abc", "label": "STATUS"}
+{"text": "total deployments in error state", "label": "COUNT"}
+{"text": "total vms in active state", "label": "COUNT"}
+{"text": "vms which are terminated", "label": "SEARCH"}
+{"text": "cloudify deployments with tag STAGING", "label": "SEARCH"}
+{"text": "aggregate vms by uptime", "label": "AGGREGATE"}
+{"text": "list virtual machines which are error", "label": "SEARCH"}
+{"text": "count deployments terminated in past 1h", "label": "COUNT"}
+{"text": "show virtual machines grouped by status", "label": "AGGREGATE"}
+{"text": "breakdown of vms status", "label": "AGGREGATE"}
+{"text": "list all cloudify deployments", "label": "SEARCH"}
+{"text": "vms where uptime > 1000", "label": "SEARCH"}
+{"text": "show cloudify deployments with failed status", "label": "SEARCH"}
+{"text": "how many cloudify deployments are stopped in last 24h", "label": "COUNT"}
+{"text": "check cloudify deployments prod-001", "label": "STATUS"}
+{"text": "show cloudify deployments grouped by status", "label": "AGGREGATE"}
+{"text": "show all deployments", "label": "SEARCH"}
+{"text": "show deployments which are not failed", "label": "SEARCH"}
+{"text": "show status of deployments ZYAS-s", "label": "STATUS"}
+{"text": "status of deployments vm-123", "label": "STATUS"}
+{"text": "check vms ZYAS-s", "label": "STATUS"}
+{"text": "how many deployments and deployments are active", "label": "COUNT"}
+{"text": "count cloudify deployments with tag TEST", "label": "COUNT"}
+{"text": "how many vms have tag CDE", "label": "COUNT"}
+{"text": "how many cloudify deployments are in running state", "label": "COUNT"}
+{"text": "show status of deployments prod-001", "label": "STATUS"}
+{"text": "deployments which are active or failed", "label": "SEARCH"}
+{"text": "breakdown of cloudify deployments status", "label": "AGGREGATE"}
+{"text": "vms with tag DEV", "label": "SEARCH"}
+{"text": "show status of vms vm-123", "label": "STATUS"}
+{"text": "deployments with tag STAGING and tag XYZ", "label": "SEARCH"}
+{"text": "count vms with tag DEV", "label": "COUNT"}
+{"text": "how many cloudify deployments and deployments are running", "label": "COUNT"}
+{"text": "show virtual machines grouped by status", "label": "AGGREGATE"}
+{"text": "distribution of virtual machines by disk", "label": "AGGREGATE"}
+{"text": "count virtual machines by status", "label": "AGGREGATE"}
+{"text": "list all deployments", "label": "SEARCH"}
+{"text": "get status of virtual machines test-vm-1", "label": "STATUS"}
+{"text": "cloudify deployments which are terminated", "label": "SEARCH"}
+{"text": "count vms by status", "label": "AGGREGATE"}
+{"text": "get status of virtual machines prod-001", "label": "STATUS"}
+{"text": "virtual machines where uptime > 90", "label": "SEARCH"}
+{"text": "aggregate vms by memory", "label": "AGGREGATE"}
+{"text": "how many deployments have tag ABC", "label": "COUNT"}
+{"text": "how many vms have tag ABC", "label": "COUNT"}
+{"text": "is virtual machines ZYAS-s active", "label": "STATUS"}
+{"text": "how many cloudify deployments are stopped", "label": "COUNT"}
+{"text": "aggregate deployments by uptime", "label": "AGGREGATE"}
+{"text": "what's the status of vms vm-123", "label": "STATUS"}
+{"text": "get deployments in error state", "label": "SEARCH"}
+{"text": "distribution of virtual machines by memory", "label": "AGGREGATE"}
+{"text": "cloudify deployments status distribution", "label": "AGGREGATE"}
+{"text": "group vms by status", "label": "AGGREGATE"}
+{"text": "what's the status of virtual machines prod-001", "label": "STATUS"}
+{"text": "how many deployments are terminated in last 24h", "label": "COUNT"}
+{"text": "vms status distribution", "label": "AGGREGATE"}
+{"text": "cloudify deployments with tag DEV and tag XYZ", "label": "SEARCH"}
+{"text": "count deployments with status terminated", "label": "COUNT"}
+{"text": "how many cloudify deployments with memory greater than 80", "label": "COUNT"}
+{"text": "what's the status of cloudify deployments ZYAS-s", "label": "STATUS"}
+{"text": "show virtual machines grouped by status", "label": "AGGREGATE"}
+{"text": "count virtual machines by status", "label": "AGGREGATE"}
+{"text": "status of virtual machines deploy-abc", "label": "STATUS"}
+{"text": "vms where uptime > 100", "label": "SEARCH"}
+{"text": "group deployments by status", "label": "AGGREGATE"}
+{"text": "cloudify deployments status distribution", "label": "AGGREGATE"}
+{"text": "virtual machines which are terminated", "label": "SEARCH"}
+{"text": "vms by status", "label": "AGGREGATE"}
+{"text": "count virtual machines terminated in past 2 hours", "label": "COUNT"}
+{"text": "is virtual machines prod-001 running", "label": "STATUS"}
+{"text": "is virtual machines prod-001 running", "label": "STATUS"}
+{"text": "is cloudify deployments prod-001 running", "label": "STATUS"}
+{"text": "virtual machines by status", "label": "AGGREGATE"}
+{"text": "show deployments grouped by status", "label": "AGGREGATE"}
+{"text": "find cloudify deployments with status stopped", "label": "SEARCH"}
+{"text": "count cloudify deployments by status", "label": "AGGREGATE"}
+{"text": "aggregate virtual machines by cpu", "label": "AGGREGATE"}
+{"text": "vms by status", "label": "AGGREGATE"}
+{"text": "all deployments with tag DEV and QA", "label": "SEARCH"}
+{"text": "how many virtual machines with cpu greater than 1000", "label": "COUNT"}
+{"text": "number of virtual machines that are failed", "label": "COUNT"}
+{"text": "virtual machines in failed state", "label": "SEARCH"}
+{"text": "how many cloudify deployments with cpu greater than 1000", "label": "COUNT"}
+{"text": "how many virtual machines have tag CDE", "label": "COUNT"}
+{"text": "virtual machines that are not running", "label": "SEARCH"}
+{"text": "show vms with running status", "label": "SEARCH"}
+{"text": "total deployments in active state", "label": "COUNT"}
+{"text": "status of cloudify deployments vm-123", "label": "STATUS"}
+{"text": "group cloudify deployments by status", "label": "AGGREGATE"}
+{"text": "deployments in failed state", "label": "SEARCH"}
+{"text": "total vms in terminated state", "label": "COUNT"}
+{"text": "cloudify deployments status distribution", "label": "AGGREGATE"}
+{"text": "aggregate virtual machines by disk", "label": "AGGREGATE"}
+{"text": "virtual machines in running state", "label": "SEARCH"}
+{"text": "how many deployments and deployments are active", "label": "COUNT"}
+{"text": "vms with tag DEV and tag QA", "label": "SEARCH"}
+{"text": "breakdown of virtual machines status", "label": "AGGREGATE"}
+{"text": "virtual machines where cpu > 1000", "label": "SEARCH"}
+{"text": "how many virtual machines with disk greater than 50", "label": "COUNT"}
+{"text": "virtual machines by status", "label": "AGGREGATE"}
+{"text": "get cloudify deployments in active state", "label": "SEARCH"}
+{"text": "check virtual machines ZYAS-s", "label": "STATUS"}
+{"text": "aggregate deployments by cpu", "label": "AGGREGATE"}
+{"text": "show vms grouped by status", "label": "AGGREGATE"}
+{"text": "show status of cloudify deployments ZYAS-s", "label": "STATUS"}
+{"text": "count vms by status", "label": "AGGREGATE"}
+{"text": "get status of virtual machines deploy-abc", "label": "STATUS"}
+{"text": "cloudify deployments which are active", "label": "SEARCH"}
+{"text": "breakdown of deployments status", "label": "AGGREGATE"}
+{"text": "count virtual machines by status", "label": "AGGREGATE"}
+{"text": "is virtual machines vm-123 running", "label": "STATUS"}
+{"text": "distribution of deployments by cpu", "label": "AGGREGATE"}
+{"text": "distribution of cloudify deployments by cpu", "label": "AGGREGATE"}
+{"text": "number of vms that are stopped", "label": "COUNT"}
+{"text": "get status of deployments deploy-abc", "label": "STATUS"}
+{"text": "breakdown of virtual machines status", "label": "AGGREGATE"}
+{"text": "count vms terminated in past 2 hours", "label": "COUNT"}
+{"text": "status of cloudify deployments ZYAS-s", "label": "STATUS"}
+{"text": "is vms test-vm-1 failed", "label": "STATUS"}
+{"text": "how many cloudify deployments have tag STAGING", "label": "COUNT"}
+{"text": "cloudify deployments which are error", "label": "SEARCH"}
+{"text": "status of cloudify deployments deploy-abc", "label": "STATUS"}
+{"text": "list all deployments", "label": "SEARCH"}
+{"text": "status of cloudify deployments deploy-abc", "label": "STATUS"}
+{"text": "total deployments in failed state", "label": "COUNT"}
+{"text": "fetch deployments with active status", "label": "SEARCH"}
+{"text": "how are cloudify deployments distributed by status", "label": "AGGREGATE"}
+{"text": "show vms with active status", "label": "SEARCH"}
+{"text": "get status of cloudify deployments deploy-abc", "label": "STATUS"}
+{"text": "fetch virtual machines with terminated status", "label": "SEARCH"}
+{"text": "how many vms are running", "label": "COUNT"}
+{"text": "show deployments with running status", "label": "SEARCH"}
+{"text": "how many virtual machines with uptime greater than 80", "label": "COUNT"}
+{"text": "what is the state of cloudify deployments prod-001", "label": "STATUS"}
+{"text": "show deployments grouped by status", "label": "AGGREGATE"}
+{"text": "how many vms are in active state", "label": "COUNT"}
+{"text": "how are virtual machines distributed by status", "label": "AGGREGATE"}
+{"text": "virtual machines status distribution", "label": "AGGREGATE"}
+{"text": "check vms deploy-abc", "label": "STATUS"}
+{"text": "distribution of deployments by memory", "label": "AGGREGATE"}
+{"text": "fetch deployments with active status", "label": "SEARCH"}
+{"text": "group vms by status", "label": "AGGREGATE"}
+{"text": "how are deployments distributed by status", "label": "AGGREGATE"}
+{"text": "is cloudify deployments deploy-abc running", "label": "STATUS"}
+{"text": "how many cloudify deployments are in terminated state", "label": "COUNT"}
+{"text": "vms by status", "label": "AGGREGATE"}
+{"text": "virtual machines with memory greater than 100", "label": "SEARCH"}
+{"text": "get status of deployments ZYAS-s", "label": "STATUS"}
+{"text": "breakdown of vms status", "label": "AGGREGATE"}
+{"text": "breakdown of virtual machines status", "label": "AGGREGATE"}
+{"text": "show cloudify deployments which are not stopped", "label": "SEARCH"}
+{"text": "show status of virtual machines prod-001", "label": "STATUS"}
+{"text": "how many deployments are error in last 1 hour", "label": "COUNT"}
+{"text": "display cloudify deployments that are stopped", "label": "SEARCH"}
+{"text": "group vms by status", "label": "AGGREGATE"}
+{"text": "what's the status of virtual machines test-vm-1", "label": "STATUS"}
+{"text": "vms where disk > 1000", "label": "SEARCH"}
+{"text": "what is the state of cloudify deployments test-vm-1", "label": "STATUS"}
+{"text": "get all cloudify deployments with tag PROD", "label": "SEARCH"}
+{"text": "get virtual machines in active state", "label": "SEARCH"}
+{"text": "count cloudify deployments terminated in past 2 hours", "label": "COUNT"}
+{"text": "how many cloudify deployments and deployments are stopped", "label": "COUNT"}
+{"text": "how many cloudify deployments are failed", "label": "COUNT"}
+{"text": "find vms with status failed", "label": "SEARCH"}
+{"text": "count cloudify deployments which are not running", "label": "COUNT"}
+{"text": "display virtual machines that are error", "label": "SEARCH"}
+{"text": "count all cloudify deployments", "label": "COUNT"}
+{"text": "count cloudify deployments with status stopped", "label": "COUNT"}
+{"text": "count vms with tag PROD", "label": "COUNT"}
+{"text": "virtual machines which are error or running", "label": "SEARCH"}
+{"text": "show status of cloudify deployments deploy-abc", "label": "STATUS"}
+{"text": "group vms by status", "label": "AGGREGATE"}
+{"text": "show cloudify deployments grouped by status", "label": "AGGREGATE"}
+{"text": "group deployments by status", "label": "AGGREGATE"}
+{"text": "is vms deploy-abc active", "label": "STATUS"}
+{"text": "how many virtual machines and deployments are terminated", "label": "COUNT"}
+{"text": "check vms deploy-abc", "label": "STATUS"}
+{"text": "how are vms distributed by status", "label": "AGGREGATE"}
+{"text": "how many deployments have tag ABC", "label": "COUNT"}
+{"text": "show status of vms prod-001", "label": "STATUS"}
+{"text": "virtual machines with status running and tag STAGING", "label": "SEARCH"}
+{"text": "status of cloudify deployments vm-123", "label": "STATUS"}
+{"text": "list vms with tag DEV", "label": "SEARCH"}
+{"text": "count deployments with tag TEST", "label": "COUNT"}
+{"text": "get all vms with tag STAGING", "label": "SEARCH"}
+{"text": "how are virtual machines distributed by status", "label": "AGGREGATE"}
+{"text": "is virtual machines test-vm-1 running", "label": "STATUS"}
+{"text": "vms by status", "label": "AGGREGATE"}
+{"text": "is vms vm-123 failed", "label": "STATUS"}
+{"text": "count vms with status running", "label": "COUNT"}
+{"text": "get status of vms prod-001", "label": "STATUS"}
+{"text": "total vms in error state", "label": "COUNT"}
+{"text": "is cloudify deployments deploy-abc running", "label": "STATUS"}
+{"text": "number of cloudify deployments that are running", "label": "COUNT"}
+{"text": "is virtual machines vm-123 running", "label": "STATUS"}
+{"text": "is deployments vm-123 running", "label": "STATUS"}
+{"text": "group vms by status", "label": "AGGREGATE"}
+{"text": "check deployments ZYAS-s", "label": "STATUS"}
+{"text": "cloudify deployments that are not error", "label": "SEARCH"}
+{"text": "cloudify deployments which are active", "label": "SEARCH"}
+{"text": "count cloudify deployments active in past 24h", "label": "COUNT"}
+{"text": "check cloudify deployments vm-123", "label": "STATUS"}
+{"text": "count vms by status", "label": "AGGREGATE"}
+{"text": "cloudify deployments with tag TEST and tag QA", "label": "SEARCH"}
+{"text": "show deployments grouped by status", "label": "AGGREGATE"}
+{"text": "cloudify deployments status distribution", "label": "AGGREGATE"}
+{"text": "total cloudify deployments in active state", "label": "COUNT"}
+{"text": "what's the status of deployments vm-123", "label": "STATUS"}
+{"text": "how many cloudify deployments and deployments are terminated", "label": "COUNT"}
+{"text": "what's the status of virtual machines test-vm-1", "label": "STATUS"}
+{"text": "show deployments which are running", "label": "SEARCH"}
+{"text": "count all virtual machines", "label": "COUNT"}
+{"text": "how many deployments are in error state", "label": "COUNT"}
+{"text": "count cloudify deployments with status error", "label": "COUNT"}
+{"text": "get status of cloudify deployments ZYAS-s", "label": "STATUS"}
+{"text": "find cloudify deployments with status running", "label": "SEARCH"}
+{"text": "vms by status", "label": "AGGREGATE"}
+{"text": "virtual machines by status", "label": "AGGREGATE"}
+{"text": "group virtual machines by status", "label": "AGGREGATE"}
+{"text": "how many cloudify deployments and deployments are running", "label": "COUNT"}
+{"text": "is virtual machines prod-001 running", "label": "STATUS"}
+{"text": "deployments in stopped state", "label": "SEARCH"}
+{"text": "how are deployments distributed by status", "label": "AGGREGATE"}
+{"text": "status of virtual machines vm-123", "label": "STATUS"}
+{"text": "what is the state of vms test-vm-1", "label": "STATUS"}
+{"text": "count all vms", "label": "COUNT"}
+{"text": "status of cloudify deployments prod-001", "label": "STATUS"}
+{"text": "number of cloudify deployments that are error", "label": "COUNT"}
+{"text": "distribution of cloudify deployments by uptime", "label": "AGGREGATE"}
+{"text": "find all running cloudify deployments", "label": "SEARCH"}
+{"text": "group virtual machines by status", "label": "AGGREGATE"}
+{"text": "vms where memory < 50", "label": "SEARCH"}
+{"text": "what is the state of deployments deploy-abc", "label": "STATUS"}
+{"text": "vms that are not error", "label": "SEARCH"}
+{"text": "vms with disk greater than 1000", "label": "SEARCH"}
+{"text": "distribution of vms by memory", "label": "AGGREGATE"}
+{"text": "status of virtual machines prod-001", "label": "STATUS"}
+{"text": "how are cloudify deployments distributed by status", "label": "AGGREGATE"}
+{"text": "how many deployments are running", "label": "COUNT"}
+{"text": "count cloudify deployments stopped in past 1h", "label": "COUNT"}
+{"text": "how many deployments are stopped in last 30 minutes", "label": "COUNT"}
+{"text": "what is the state of virtual machines ZYAS-s", "label": "STATUS"}
+{"text": "cloudify deployments which are active", "label": "SEARCH"}
+{"text": "find all stopped cloudify deployments", "label": "SEARCH"}
+{"text": "count virtual machines with tag CDE", "label": "COUNT"}
+{"text": "breakdown of virtual machines status", "label": "AGGREGATE"}
+{"text": "how many cloudify deployments are error", "label": "COUNT"}
+{"text": "how many virtual machines and vms are failed", "label": "COUNT"}
+{"text": "count vms by status", "label": "AGGREGATE"}
+{"text": "is virtual machines prod-001 active", "label": "STATUS"}
+{"text": "number of virtual machines that are active", "label": "COUNT"}
+{"text": "distribution of cloudify deployments by disk", "label": "AGGREGATE"}
+{"text": "get status of cloudify deployments ZYAS-s", "label": "STATUS"}
+{"text": "how many vms are active", "label": "COUNT"}
+{"text": "show vms which are failed", "label": "SEARCH"}
+{"text": "group vms by status", "label": "AGGREGATE"}
+{"text": "deployments which are stopped or failed", "label": "SEARCH"}
+{"text": "is cloudify deployments vm-123 stopped", "label": "STATUS"}
+{"text": "what's the status of virtual machines vm-123", "label": "STATUS"}
+{"text": "how many cloudify deployments and vms are active", "label": "COUNT"}
+{"text": "cloudify deployments by status", "label": "AGGREGATE"}
+{"text": "number of vms that are error", "label": "COUNT"}
+{"text": "get all cloudify deployments with tag DEV", "label": "SEARCH"}
+{"text": "count cloudify deployments active in past 1 hour", "label": "COUNT"}
+{"text": "count virtual machines which are not terminated", "label": "COUNT"}
+{"text": "what is the state of cloudify deployments test-vm-1", "label": "STATUS"}
+{"text": "show status of deployments prod-001", "label": "STATUS"}
+{"text": "display vms that are error", "label": "SEARCH"}
+{"text": "show deployments which are not error", "label": "SEARCH"}
+{"text": "distribution of virtual machines by memory", "label": "AGGREGATE"}
+{"text": "cloudify deployments where cpu < 90", "label": "SEARCH"}
+{"text": "how many deployments are in failed state", "label": "COUNT"}
+{"text": "distribution of virtual machines by disk", "label": "AGGREGATE"}
+{"text": "get status of cloudify deployments ZYAS-s", "label": "STATUS"}
+{"text": "breakdown of cloudify deployments status", "label": "AGGREGATE"}
+{"text": "what's the status of virtual machines ZYAS-s", "label": "STATUS"}
+{"text": "show virtual machines with tag ABC", "label": "SEARCH"}
+{"text": "show deployments which are not terminated", "label": "SEARCH"}
+{"text": "get cloudify deployments in terminated state", "label": "SEARCH"}
+{"text": "count cloudify deployments with tag PROD", "label": "COUNT"}
+{"text": "distribution of vms by uptime", "label": "AGGREGATE"}
+{"text": "count cloudify deployments with status failed", "label": "COUNT"}
+{"text": "deployments that are not stopped", "label": "SEARCH"}
+{"text": "fetch cloudify deployments with terminated status", "label": "SEARCH"}
+{"text": "list virtual machines with tag TEST", "label": "SEARCH"}
+{"text": "show deployments with tag DEV", "label": "SEARCH"}
+{"text": "what's the status of vms deploy-abc", "label": "STATUS"}
+{"text": "how are cloudify deployments distributed by status", "label": "AGGREGATE"}
+{"text": "what's the status of cloudify deployments prod-001", "label": "STATUS"}
+{"text": "cloudify deployments with tag CDE and tag BACKUP", "label": "SEARCH"}
+{"text": "virtual machines with tag STAGING", "label": "SEARCH"}
+{"text": "show virtual machines with terminated status", "label": "SEARCH"}
+{"text": "deployments with memory less than 90", "label": "SEARCH"}
+{"text": "show virtual machines grouped by status", "label": "AGGREGATE"}
+{"text": "what's the status of deployments ZYAS-s", "label": "STATUS"}
+{"text": "show deployments with terminated status", "label": "SEARCH"}
+{"text": "how are deployments distributed by status", "label": "AGGREGATE"}
+{"text": "fetch cloudify deployments with error status", "label": "SEARCH"}
+{"text": "how many deployments have tag CDE", "label": "COUNT"}
+{"text": "number of vms that are stopped", "label": "COUNT"}
+{"text": "how many vms with cpu greater than 50", "label": "COUNT"}
+{"text": "count vms by status", "label": "AGGREGATE"}
+{"text": "get all deployments with tag TEST", "label": "SEARCH"}
+{"text": "aggregate deployments by memory", "label": "AGGREGATE"}
+{"text": "how are cloudify deployments distributed by status", "label": "AGGREGATE"}
+{"text": "what's the status of vms deploy-abc", "label": "STATUS"}
+{"text": "is virtual machines deploy-abc running", "label": "STATUS"}
+{"text": "how many cloudify deployments are in failed state", "label": "COUNT"}
+{"text": "how many cloudify deployments with uptime greater than 90", "label": "COUNT"}
+{"text": "count all cloudify deployments", "label": "COUNT"}
+{"text": "breakdown of cloudify deployments status", "label": "AGGREGATE"}
+{"text": "deployments by status", "label": "AGGREGATE"}
+{"text": "what is the state of virtual machines test-vm-1", "label": "STATUS"}
+{"text": "how many virtual machines are terminated in last 24h", "label": "COUNT"}
+{"text": "count virtual machines stopped in past 1 hour", "label": "COUNT"}
+{"text": "list vms with tag DEV", "label": "SEARCH"}
+{"text": "how many deployments with disk greater than 90", "label": "COUNT"}
+{"text": "display virtual machines that are active", "label": "SEARCH"}
+{"text": "how many cloudify deployments and vms are error", "label": "COUNT"}
+{"text": "check deployments ZYAS-s", "label": "STATUS"}
+{"text": "check deployments test-vm-1", "label": "STATUS"}
+{"text": "number of virtual machines that are active", "label": "COUNT"}
+{"text": "what's the status of cloudify deployments test-vm-1", "label": "STATUS"}
+{"text": "how are deployments distributed by status", "label": "AGGREGATE"}
+{"text": "check vms vm-123", "label": "STATUS"}
+{"text": "how many virtual machines have tag STAGING", "label": "COUNT"}
+{"text": "count all virtual machines", "label": "COUNT"}
+{"text": "show status of cloudify deployments deploy-abc", "label": "STATUS"}
+{"text": "virtual machines with status stopped and tag CDE", "label": "SEARCH"}
+{"text": "vms where disk > 90", "label": "SEARCH"}
+{"text": "check cloudify deployments test-vm-1", "label": "STATUS"}
+{"text": "count vms by status", "label": "AGGREGATE"}
+{"text": "how are virtual machines distributed by status", "label": "AGGREGATE"}
+{"text": "count cloudify deployments with status failed", "label": "COUNT"}
+{"text": "what is the state of deployments prod-001", "label": "STATUS"}
+{"text": "list all vms", "label": "SEARCH"}
+{"text": "aggregate deployments by cpu", "label": "AGGREGATE"}
+{"text": "how many vms have tag DEV", "label": "COUNT"}
+{"text": "list all deployments", "label": "SEARCH"}
+{"text": "number of virtual machines that are running", "label": "COUNT"}
+{"text": "get status of vms vm-123", "label": "STATUS"}
+{"text": "show all deployments", "label": "SEARCH"}
+{"text": "distribution of virtual machines by cpu", "label": "AGGREGATE"}
+{"text": "count all deployments", "label": "COUNT"}
+{"text": "show all vms", "label": "SEARCH"}
+{"text": "show deployments grouped by status", "label": "AGGREGATE"}
+{"text": "cloudify deployments that are not failed", "label": "SEARCH"}
+{"text": "get all cloudify deployments with tag PROD", "label": "SEARCH"}
+{"text": "show virtual machines which are not error", "label": "SEARCH"}
+{"text": "show all deployments", "label": "SEARCH"}
+{"text": "aggregate vms by uptime", "label": "AGGREGATE"}
+{"text": "what's the status of deployments vm-123", "label": "STATUS"}
+{"text": "count cloudify deployments by status", "label": "AGGREGATE"}
+{"text": "show all vms", "label": "SEARCH"}
+{"text": "what's the status of virtual machines prod-001", "label": "STATUS"}
+{"text": "cloudify deployments by status", "label": "AGGREGATE"}
+{"text": "status of deployments prod-001", "label": "STATUS"}
+{"text": "how many cloudify deployments have tag CDE", "label": "COUNT"}
+{"text": "deployments with memory less than 100", "label": "SEARCH"}
+{"text": "virtual machines by status", "label": "AGGREGATE"}
+{"text": "how many vms are terminated in last 30 minutes", "label": "COUNT"}
+{"text": "distribution of virtual machines by uptime", "label": "AGGREGATE"}
+{"text": "find all terminated deployments", "label": "SEARCH"}
+{"text": "what is the state of vms prod-001", "label": "STATUS"}
+{"text": "how are vms distributed by status", "label": "AGGREGATE"}
+{"text": "count virtual machines with tag ABC", "label": "COUNT"}
+{"text": "count vms with tag DEV", "label": "COUNT"}
+{"text": "show status of cloudify deployments ZYAS-s", "label": "STATUS"}
+{"text": "deployments by status", "label": "AGGREGATE"}
+{"text": "how are virtual machines distributed by status", "label": "AGGREGATE"}
+{"text": "total virtual machines in stopped state", "label": "COUNT"}
+{"text": "number of vms that are running", "label": "COUNT"}
+{"text": "count vms with tag TEST", "label": "COUNT"}
+{"text": "show deployments grouped by status", "label": "AGGREGATE"}
+{"text": "deployments where cpu < 90", "label": "SEARCH"}
+{"text": "cloudify deployments status distribution", "label": "AGGREGATE"}
+{"text": "how many cloudify deployments are failed", "label": "COUNT"}
+{"text": "aggregate virtual machines by disk", "label": "AGGREGATE"}
+{"text": "deployments where disk > 100", "label": "SEARCH"}
+{"text": "show status of deployments vm-123", "label": "STATUS"}
+{"text": "display virtual machines that are stopped", "label": "SEARCH"}
+{"text": "get status of cloudify deployments vm-123", "label": "STATUS"}
+{"text": "cloudify deployments by status", "label": "AGGREGATE"}
+{"text": "is deployments test-vm-1 running", "label": "STATUS"}
+{"text": "how are vms distributed by status", "label": "AGGREGATE"}
+{"text": "count vms by status", "label": "AGGREGATE"}
+{"text": "show status of virtual machines test-vm-1", "label": "STATUS"}
+{"text": "how many deployments with memory greater than 80", "label": "COUNT"}
+{"text": "cloudify deployments with cpu greater than 80", "label": "SEARCH"}
+{"text": "list virtual machines which are active", "label": "SEARCH"}
+{"text": "count all deployments", "label": "COUNT"}
+{"text": "get all virtual machines with tag DEV", "label": "SEARCH"}
+{"text": "what is the state of cloudify deployments deploy-abc", "label": "STATUS"}
+{"text": "status of deployments deploy-abc", "label": "STATUS"}
+{"text": "count cloudify deployments with tag DEV", "label": "COUNT"}
+{"text": "vms where memory > 90", "label": "SEARCH"}
+{"text": "check cloudify deployments prod-001", "label": "STATUS"}
+{"text": "how many vms are in failed state", "label": "COUNT"}
+{"text": "how many virtual machines and deployments are active", "label": "COUNT"}
+{"text": "what's the status of cloudify deployments test-vm-1", "label": "STATUS"}
+{"text": "group cloudify deployments by status", "label": "AGGREGATE"}
+{"text": "vms by status", "label": "AGGREGATE"}
+{"text": "vms with tag TEST", "label": "SEARCH"}
+{"text": "how are deployments distributed by status", "label": "AGGREGATE"}
+{"text": "how many deployments with disk greater than 50", "label": "COUNT"}
+{"text": "show deployments with tag CDE", "label": "SEARCH"}
+{"text": "is cloudify deployments prod-001 active", "label": "STATUS"}
+{"text": "how are deployments distributed by status", "label": "AGGREGATE"}
+{"text": "count cloudify deployments with status stopped", "label": "COUNT"}
+{"text": "distribution of cloudify deployments by disk", "label": "AGGREGATE"}
+{"text": "status of virtual machines prod-001", "label": "STATUS"}
+{"text": "count all vms", "label": "COUNT"}
+{"text": "how many cloudify deployments have tag CDE", "label": "COUNT"}
+{"text": "is cloudify deployments prod-001 running", "label": "STATUS"}
+{"text": "deployments where cpu < 100", "label": "SEARCH"}
+{"text": "virtual machines by status", "label": "AGGREGATE"}
+{"text": "how many deployments are terminated in last 30 minutes", "label": "COUNT"}
+{"text": "count vms which are not active", "label": "COUNT"}
+{"text": "what is the state of deployments deploy-abc", "label": "STATUS"}
+{"text": "cloudify deployments with status terminated and tag TEST", "label": "SEARCH"}
+{"text": "aggregate cloudify deployments by memory", "label": "AGGREGATE"}
+{"text": "virtual machines status distribution", "label": "AGGREGATE"}
+{"text": "deployments status distribution", "label": "AGGREGATE"}
+{"text": "how are deployments distributed by status", "label": "AGGREGATE"}
+{"text": "count deployments with tag ABC", "label": "COUNT"}
+{"text": "how many deployments are active", "label": "COUNT"}
+{"text": "display virtual machines that are failed", "label": "SEARCH"}
+{"text": "show deployments with tag ABC", "label": "SEARCH"}
+{"text": "show status of vms ZYAS-s", "label": "STATUS"}
+{"text": "how many deployments with uptime greater than 1000", "label": "COUNT"}
+{"text": "is virtual machines vm-123 running", "label": "STATUS"}
+{"text": "what is the state of deployments ZYAS-s", "label": "STATUS"}
+{"text": "breakdown of cloudify deployments status", "label": "AGGREGATE"}
+{"text": "how many virtual machines are in stopped state", "label": "COUNT"}
+{"text": "show cloudify deployments with tag TEST", "label": "SEARCH"}
+{"text": "virtual machines where memory < 100", "label": "SEARCH"}
+{"text": "vms status distribution", "label": "AGGREGATE"}
+{"text": "virtual machines which are stopped", "label": "SEARCH"}
+{"text": "show deployments grouped by status", "label": "AGGREGATE"}
+{"text": "is cloudify deployments prod-001 running", "label": "STATUS"}
+{"text": "how many virtual machines are failed in last 1h", "label": "COUNT"}
+{"text": "how are deployments distributed by status", "label": "AGGREGATE"}
+{"text": "status of cloudify deployments vm-123", "label": "STATUS"}
+{"text": "what's the status of virtual machines test-vm-1", "label": "STATUS"}
+{"text": "how many cloudify deployments are failed", "label": "COUNT"}
+{"text": "count vms which are not failed", "label": "COUNT"}
+{"text": "distribution of cloudify deployments by cpu", "label": "AGGREGATE"}
+{"text": "check vms deploy-abc", "label": "STATUS"}
+{"text": "show status of virtual machines vm-123", "label": "STATUS"}
+{"text": "list deployments with tag PROD", "label": "SEARCH"}
+{"text": "show deployments grouped by status", "label": "AGGREGATE"}
+{"text": "cloudify deployments with uptime less than 80", "label": "SEARCH"}
+{"text": "breakdown of cloudify deployments status", "label": "AGGREGATE"}
+{"text": "count virtual machines which are not active", "label": "COUNT"}
+{"text": "show status of deployments vm-123", "label": "STATUS"}
+{"text": "count cloudify deployments by status", "label": "AGGREGATE"}
+{"text": "show deployments grouped by status", "label": "AGGREGATE"}
+{"text": "what is the state of deployments prod-001", "label": "STATUS"}
+{"text": "cloudify deployments with uptime less than 80", "label": "SEARCH"}
+{"text": "total vms in error state", "label": "COUNT"}
+{"text": "show virtual machines grouped by status", "label": "AGGREGATE"}
+{"text": "check virtual machines vm-123", "label": "STATUS"}
+{"text": "aggregate vms by disk", "label": "AGGREGATE"}
+{"text": "how many cloudify deployments have tag CDE", "label": "COUNT"}
+{"text": "aggregate deployments by uptime", "label": "AGGREGATE"}
+{"text": "list virtual machines with tag TEST", "label": "SEARCH"}
+{"text": "breakdown of virtual machines status", "label": "AGGREGATE"}
+{"text": "show status of deployments ZYAS-s", "label": "STATUS"}
+{"text": "list deployments with tag PROD", "label": "SEARCH"}
+{"text": "total vms in running state", "label": "COUNT"}
+{"text": "get status of cloudify deployments ZYAS-s", "label": "STATUS"}
+{"text": "what is the state of deployments ZYAS-s", "label": "STATUS"}
+{"text": "show cloudify deployments which are stopped", "label": "SEARCH"}
+{"text": "what's the status of cloudify deployments ZYAS-s", "label": "STATUS"}
+{"text": "deployments status distribution", "label": "AGGREGATE"}
+{"text": "number of cloudify deployments that are error", "label": "COUNT"}
+{"text": "check deployments vm-123", "label": "STATUS"}
+{"text": "is virtual machines ZYAS-s running", "label": "STATUS"}
+{"text": "what is the state of deployments prod-001", "label": "STATUS"}
+{"text": "check virtual machines test-vm-1", "label": "STATUS"}
+{"text": "fetch virtual machines with stopped status", "label": "SEARCH"}
+{"text": "what's the status of cloudify deployments ZYAS-s", "label": "STATUS"}
+{"text": "find virtual machines with status stopped", "label": "SEARCH"}
+{"text": "aggregate virtual machines by disk", "label": "AGGREGATE"}
+{"text": "how are virtual machines distributed by status", "label": "AGGREGATE"}
+{"text": "cloudify deployments which are terminated", "label": "SEARCH"}
+{"text": "show all deployments", "label": "SEARCH"}
+{"text": "what is the state of virtual machines prod-001", "label": "STATUS"}
+{"text": "how many deployments are in failed state", "label": "COUNT"}
+{"text": "count virtual machines which are not error", "label": "COUNT"}
+{"text": "get deployments in running state", "label": "SEARCH"}
+{"text": "show vms grouped by status", "label": "AGGREGATE"}
+{"text": "number of cloudify deployments that are failed", "label": "COUNT"}
+{"text": "how many virtual machines with disk greater than 80", "label": "COUNT"}
+{"text": "aggregate vms by disk", "label": "AGGREGATE"}
+{"text": "how many vms with memory greater than 50", "label": "COUNT"}
+{"text": "get status of deployments test-vm-1", "label": "STATUS"}
+{"text": "vms with tag CDE and tag UAT", "label": "SEARCH"}
+{"text": "check cloudify deployments deploy-abc", "label": "STATUS"}
+{"text": "show virtual machines grouped by status", "label": "AGGREGATE"}
+{"text": "deployments by status", "label": "AGGREGATE"}
+{"text": "how many deployments are terminated in last 30 minutes", "label": "COUNT"}
+{"text": "how many vms have tag STAGING", "label": "COUNT"}
+{"text": "get cloudify deployments in error state", "label": "SEARCH"}
+{"text": "cloudify deployments with status running and tag PROD", "label": "SEARCH"}
+{"text": "status of deployments deploy-abc", "label": "STATUS"}
+{"text": "get deployments in terminated state", "label": "SEARCH"}
+{"text": "get vms in stopped state", "label": "SEARCH"}
+{"text": "show virtual machines grouped by status", "label": "AGGREGATE"}
+{"text": "status of virtual machines vm-123", "label": "STATUS"}
+{"text": "group virtual machines by status", "label": "AGGREGATE"}
+{"text": "vms with cpu less than 1000", "label": "SEARCH"}
+{"text": "show deployments which are error", "label": "SEARCH"}
+{"text": "show vms grouped by status", "label": "AGGREGATE"}
+{"text": "deployments status distribution", "label": "AGGREGATE"}
+{"text": "aggregate vms by uptime", "label": "AGGREGATE"}
+{"text": "group deployments by status", "label": "AGGREGATE"}
+{"text": "count vms which are not stopped", "label": "COUNT"}
+{"text": "distribution of deployments by cpu", "label": "AGGREGATE"}
+{"text": "status of vms ZYAS-s", "label": "STATUS"}
+{"text": "how are virtual machines distributed by status", "label": "AGGREGATE"}
+{"text": "virtual machines with disk greater than 90", "label": "SEARCH"}
+{"text": "show virtual machines with tag TEST", "label": "SEARCH"}
+{"text": "display cloudify deployments that are active", "label": "SEARCH"}
+{"text": "get vms in running state", "label": "SEARCH"}
+{"text": "distribution of virtual machines by disk", "label": "AGGREGATE"}
+{"text": "show virtual machines grouped by status", "label": "AGGREGATE"}
+{"text": "virtual machines with memory less than 1000", "label": "SEARCH"}
+{"text": "count virtual machines with status terminated", "label": "COUNT"}
+{"text": "virtual machines by status", "label": "AGGREGATE"}
+{"text": "how many deployments and deployments are running", "label": "COUNT"}
+{"text": "deployments status distribution", "label": "AGGREGATE"}
+{"text": "show status of deployments prod-001", "label": "STATUS"}
+{"text": "total deployments in active state", "label": "COUNT"}
+{"text": "virtual machines with tag DEV", "label": "SEARCH"}
+{"text": "list cloudify deployments with tag PROD", "label": "SEARCH"}
+{"text": "how many cloudify deployments are terminated", "label": "COUNT"}
+{"text": "total deployments in failed state", "label": "COUNT"}
+{"text": "what's the status of deployments deploy-abc", "label": "STATUS"}
+{"text": "what's the status of cloudify deployments ZYAS-s", "label": "STATUS"}
+{"text": "show vms grouped by status", "label": "AGGREGATE"}
+{"text": "check vms test-vm-1", "label": "STATUS"}
+{"text": "virtual machines in stopped state", "label": "SEARCH"}
+{"text": "distribution of virtual machines by disk", "label": "AGGREGATE"}
+{"text": "count cloudify deployments running in past 30 minutes", "label": "COUNT"}
+{"text": "distribution of deployments by disk", "label": "AGGREGATE"}
+{"text": "show virtual machines grouped by status", "label": "AGGREGATE"}
+{"text": "cloudify deployments which are error or failed", "label": "SEARCH"}
+{"text": "number of vms that are terminated", "label": "COUNT"}
+{"text": "show virtual machines which are not terminated", "label": "SEARCH"}
+{"text": "all deployments with tag ABC and BACKUP", "label": "SEARCH"}
+{"text": "deployments with tag CDE", "label": "SEARCH"}
+{"text": "count virtual machines by status", "label": "AGGREGATE"}
+{"text": "how many vms are in stopped state", "label": "COUNT"}
+{"text": "show cloudify deployments grouped by status", "label": "AGGREGATE"}
+{"text": "number of deployments that are running", "label": "COUNT"}
+{"text": "check deployments test-vm-1", "label": "STATUS"}
+{"text": "aggregate cloudify deployments by disk", "label": "AGGREGATE"}
+{"text": "breakdown of virtual machines status", "label": "AGGREGATE"}
+{"text": "count vms with tag TEST", "label": "COUNT"}
+{"text": "list cloudify deployments with tag CDE", "label": "SEARCH"}
+{"text": "cloudify deployments with tag ABC and tag UAT", "label": "SEARCH"}
+{"text": "how many virtual machines are terminated in last 1 hour", "label": "COUNT"}
+{"text": "breakdown of cloudify deployments status", "label": "AGGREGATE"}
+{"text": "count virtual machines failed in past 30 minutes", "label": "COUNT"}
+{"text": "aggregate cloudify deployments by memory", "label": "AGGREGATE"}
+{"text": "display cloudify deployments that are failed", "label": "SEARCH"}
+{"text": "virtual machines with tag STAGING", "label": "SEARCH"}
+{"text": "all deployments with tag ABC and BACKUP", "label": "SEARCH"}
+{"text": "how many virtual machines are active", "label": "COUNT"}
+{"text": "fetch cloudify deployments with stopped status", "label": "SEARCH"}
+{"text": "cloudify deployments by status", "label": "AGGREGATE"}
+{"text": "check cloudify deployments deploy-abc", "label": "STATUS"}
+{"text": "deployments that are not error", "label": "SEARCH"}
+{"text": "what is the state of cloudify deployments test-vm-1", "label": "STATUS"}
+{"text": "deployments with tag DEV", "label": "SEARCH"}
+{"text": "show virtual machines grouped by status", "label": "AGGREGATE"}
+{"text": "how many cloudify deployments are error", "label": "COUNT"}
+{"text": "how many deployments and deployments are failed", "label": "COUNT"}
+{"text": "vms with memory greater than 50", "label": "SEARCH"}
+{"text": "deployments with status stopped and tag CDE", "label": "SEARCH"}
+{"text": "count vms by status", "label": "AGGREGATE"}
+{"text": "what is the state of vms vm-123", "label": "STATUS"}
+{"text": "group cloudify deployments by status", "label": "AGGREGATE"}
+{"text": "is virtual machines ZYAS-s running", "label": "STATUS"}
+{"text": "cloudify deployments which are active", "label": "SEARCH"}
+{"text": "count cloudify deployments running in past 1 hour", "label": "COUNT"}
+{"text": "group virtual machines by status", "label": "AGGREGATE"}
+{"text": "what's the status of deployments ZYAS-s", "label": "STATUS"}
+{"text": "number of cloudify deployments that are error", "label": "COUNT"}
+{"text": "count deployments which are not error", "label": "COUNT"}
+{"text": "aggregate cloudify deployments by memory", "label": "AGGREGATE"}
+{"text": "distribution of virtual machines by uptime", "label": "AGGREGATE"}
+{"text": "how are deployments distributed by status", "label": "AGGREGATE"}
+{"text": "count vms active in past 30 minutes", "label": "COUNT"}
+{"text": "group cloudify deployments by status", "label": "AGGREGATE"}
+{"text": "aggregate cloudify deployments by cpu", "label": "AGGREGATE"}
+{"text": "how are cloudify deployments distributed by status", "label": "AGGREGATE"}
+{"text": "what is the state of cloudify deployments test-vm-1", "label": "STATUS"}
+{"text": "how many cloudify deployments are stopped in last 30 minutes", "label": "COUNT"}
+{"text": "show virtual machines grouped by status", "label": "AGGREGATE"}
+{"text": "is cloudify deployments prod-001 failed", "label": "STATUS"}
+{"text": "show status of cloudify deployments deploy-abc", "label": "STATUS"}
+{"text": "distribution of deployments by disk", "label": "AGGREGATE"}
+{"text": "cloudify deployments by status", "label": "AGGREGATE"}
+{"text": "show virtual machines with stopped status", "label": "SEARCH"}
+{"text": "check virtual machines prod-001", "label": "STATUS"}
+{"text": "get status of vms test-vm-1", "label": "STATUS"}
+{"text": "check deployments deploy-abc", "label": "STATUS"}
+{"text": "show vms grouped by status", "label": "AGGREGATE"}
+{"text": "show all deployments", "label": "SEARCH"}
+{"text": "what's the status of cloudify deployments prod-001", "label": "STATUS"}
+{"text": "how many virtual machines and deployments are running", "label": "COUNT"}
+{"text": "vms by status", "label": "AGGREGATE"}
+{"text": "count cloudify deployments with status failed", "label": "COUNT"}
+{"text": "fetch vms with error status", "label": "SEARCH"}
+{"text": "how many cloudify deployments are active in last 2 hours", "label": "COUNT"}
+{"text": "is cloudify deployments prod-001 running", "label": "STATUS"}
+{"text": "show cloudify deployments with tag STAGING", "label": "SEARCH"}
+{"text": "count deployments with tag CDE", "label": "COUNT"}
+{"text": "count virtual machines which are not failed", "label": "COUNT"}
+{"text": "vms by status", "label": "AGGREGATE"}
+{"text": "show vms with tag STAGING", "label": "SEARCH"}
+{"text": "status of deployments prod-001", "label": "STATUS"}
+{"text": "all deployments with tag DEV and XYZ", "label": "SEARCH"}
+{"text": "how many virtual machines are failed in last 2 hours", "label": "COUNT"}
+{"text": "what is the state of vms deploy-abc", "label": "STATUS"}
+{"text": "is cloudify deployments prod-001 running", "label": "STATUS"}
+{"text": "how are cloudify deployments distributed by status", "label": "AGGREGATE"}
+{"text": "deployments which are failed or failed", "label": "SEARCH"}
+{"text": "cloudify deployments which are stopped or failed", "label": "SEARCH"}
+{"text": "is cloudify deployments prod-001 running", "label": "STATUS"}
+{"text": "number of deployments that are active", "label": "COUNT"}
+{"text": "breakdown of vms status", "label": "AGGREGATE"}
+{"text": "group deployments by status", "label": "AGGREGATE"}
+{"text": "cloudify deployments status distribution", "label": "AGGREGATE"}
+{"text": "vms where uptime > 90", "label": "SEARCH"}
+{"text": "is vms deploy-abc running", "label": "STATUS"}
+{"text": "count cloudify deployments with status terminated", "label": "COUNT"}
+{"text": "count vms by status", "label": "AGGREGATE"}
+{"text": "count deployments by status", "label": "AGGREGATE"}
+{"text": "show virtual machines with tag TEST", "label": "SEARCH"}
+{"text": "get all vms with tag ABC", "label": "SEARCH"}
+{"text": "is virtual machines ZYAS-s active", "label": "STATUS"}
+{"text": "is cloudify deployments vm-123 running", "label": "STATUS"}
+{"text": "distribution of vms by uptime", "label": "AGGREGATE"}
+{"text": "distribution of deployments by memory", "label": "AGGREGATE"}
+{"text": "show status of cloudify deployments vm-123", "label": "STATUS"}
+{"text": "deployments status distribution", "label": "AGGREGATE"}
+{"text": "get status of virtual machines prod-001", "label": "STATUS"}
+{"text": "get all vms with tag STAGING", "label": "SEARCH"}
+{"text": "all vms with tag PROD and BACKUP", "label": "SEARCH"}
+{"text": "count virtual machines with tag DEV", "label": "COUNT"}
+{"text": "distribution of vms by memory", "label": "AGGREGATE"}
+{"text": "group deployments by status", "label": "AGGREGATE"}
+{"text": "is deployments vm-123 running", "label": "STATUS"}
+{"text": "group deployments by status", "label": "AGGREGATE"}
+{"text": "find all active cloudify deployments", "label": "SEARCH"}
+{"text": "get status of cloudify deployments ZYAS-s", "label": "STATUS"}
+{"text": "fetch virtual machines with failed status", "label": "SEARCH"}
+{"text": "how many cloudify deployments are failed in last 24h", "label": "COUNT"}
+{"text": "count virtual machines error in past 1h", "label": "COUNT"}
+{"text": "what's the status of vms ZYAS-s", "label": "STATUS"}
+{"text": "find vms with status running", "label": "SEARCH"}
+{"text": "virtual machines with tag ABC", "label": "SEARCH"}
+{"text": "show status of virtual machines ZYAS-s", "label": "STATUS"}
+{"text": "count deployments with tag ABC", "label": "COUNT"}
+{"text": "what's the status of cloudify deployments ZYAS-s", "label": "STATUS"}
+{"text": "all virtual machines with tag DEV and BACKUP", "label": "SEARCH"}
+{"text": "show status of cloudify deployments prod-001", "label": "STATUS"}
+{"text": "show status of vms test-vm-1", "label": "STATUS"}
+{"text": "how many virtual machines have tag DEV", "label": "COUNT"}
+{"text": "total cloudify deployments in running state", "label": "COUNT"}
+{"text": "virtual machines by status", "label": "AGGREGATE"}
+{"text": "show status of deployments ZYAS-s", "label": "STATUS"}
+{"text": "status of vms prod-001", "label": "STATUS"}
+{"text": "how many virtual machines and vms are terminated", "label": "COUNT"}
+{"text": "find all failed virtual machines", "label": "SEARCH"}
+{"text": "how many cloudify deployments are error", "label": "COUNT"}
+{"text": "how many vms and vms are failed", "label": "COUNT"}
+{"text": "show status of vms test-vm-1", "label": "STATUS"}
+{"text": "how many virtual machines have tag STAGING", "label": "COUNT"}
+{"text": "virtual machines where disk < 1000", "label": "SEARCH"}
+{"text": "cloudify deployments by status", "label": "AGGREGATE"}
+{"text": "breakdown of vms status", "label": "AGGREGATE"}
+{"text": "count virtual machines error in past 1h", "label": "COUNT"}
+{"text": "how many deployments are in error state", "label": "COUNT"}
+{"text": "show vms which are not active", "label": "SEARCH"}
+{"text": "count deployments which are not failed", "label": "COUNT"}
+{"text": "count deployments which are not error", "label": "COUNT"}
+{"text": "what's the status of deployments test-vm-1", "label": "STATUS"}
+{"text": "vms which are running or failed", "label": "SEARCH"}
+{"text": "check virtual machines test-vm-1", "label": "STATUS"}
+{"text": "is deployments prod-001 active", "label": "STATUS"}
+{"text": "count virtual machines terminated in past 1h", "label": "COUNT"}
+{"text": "how many cloudify deployments and vms are running", "label": "COUNT"}
+{"text": "breakdown of deployments status", "label": "AGGREGATE"}
+{"text": "is vms deploy-abc active", "label": "STATUS"}
+{"text": "show vms with failed status", "label": "SEARCH"}
+{"text": "list all vms", "label": "SEARCH"}
+{"text": "distribution of deployments by disk", "label": "AGGREGATE"}
+{"text": "is vms deploy-abc running", "label": "STATUS"}
+{"text": "get all deployments with tag DEV", "label": "SEARCH"}
+{"text": "how many virtual machines have tag CDE", "label": "COUNT"}
+{"text": "count virtual machines with status active", "label": "COUNT"}
+{"text": "show virtual machines grouped by status", "label": "AGGREGATE"}
+{"text": "is virtual machines deploy-abc error", "label": "STATUS"}
+{"text": "status of cloudify deployments test-vm-1", "label": "STATUS"}
+{"text": "virtual machines with status error and tag TEST", "label": "SEARCH"}
+{"text": "status of cloudify deployments deploy-abc", "label": "STATUS"}
+{"text": "is cloudify deployments ZYAS-s running", "label": "STATUS"}
+{"text": "show deployments grouped by status", "label": "AGGREGATE"}
+{"text": "fetch cloudify deployments with error status", "label": "SEARCH"}
+{"text": "show all vms", "label": "SEARCH"}
+{"text": "cloudify deployments which are active", "label": "SEARCH"}
+{"text": "how many vms are in terminated state", "label": "COUNT"}
+{"text": "get status of virtual machines vm-123", "label": "STATUS"}
+{"text": "deployments which are terminated", "label": "SEARCH"}
+{"text": "fetch vms with terminated status", "label": "SEARCH"}
+{"text": "status of deployments deploy-abc", "label": "STATUS"}
+{"text": "is deployments test-vm-1 running", "label": "STATUS"}
+{"text": "find deployments with status stopped", "label": "SEARCH"}
+{"text": "how many virtual machines have tag TEST", "label": "COUNT"}
+{"text": "aggregate virtual machines by uptime", "label": "AGGREGATE"}
+{"text": "all virtual machines with tag CDE and QA", "label": "SEARCH"}
+{"text": "deployments status distribution", "label": "AGGREGATE"}
+{"text": "deployments where memory > 80", "label": "SEARCH"}
+{"text": "show cloudify deployments grouped by status", "label": "AGGREGATE"}
+{"text": "get status of virtual machines deploy-abc", "label": "STATUS"}
+{"text": "count all deployments", "label": "COUNT"}
+{"text": "virtual machines with cpu less than 100", "label": "SEARCH"}
+{"text": "how are virtual machines distributed by status", "label": "AGGREGATE"}
+{"text": "check vms vm-123", "label": "STATUS"}
+{"text": "cloudify deployments status distribution", "label": "AGGREGATE"}
+{"text": "count cloudify deployments by status", "label": "AGGREGATE"}
+{"text": "virtual machines status distribution", "label": "AGGREGATE"}
+{"text": "cloudify deployments with cpu less than 90", "label": "SEARCH"}
+{"text": "show cloudify deployments with failed status", "label": "SEARCH"}
+{"text": "all vms with tag TEST and UAT", "label": "SEARCH"}
+{"text": "what's the status of virtual machines vm-123", "label": "STATUS"}
+{"text": "vms status distribution", "label": "AGGREGATE"}
+{"text": "check virtual machines test-vm-1", "label": "STATUS"}
+{"text": "number of virtual machines that are terminated", "label": "COUNT"}
+{"text": "how are vms distributed by status", "label": "AGGREGATE"}
+{"text": "how many cloudify deployments are in failed state", "label": "COUNT"}
+{"text": "count cloudify deployments by status", "label": "AGGREGATE"}
+{"text": "status of virtual machines vm-123", "label": "STATUS"}
+{"text": "show virtual machines which are not active", "label": "SEARCH"}
+{"text": "how many vms with uptime greater than 90", "label": "COUNT"}
+{"text": "count virtual machines with status error", "label": "COUNT"}
+{"text": "check deployments test-vm-1", "label": "STATUS"}
+{"text": "show all vms", "label": "SEARCH"}

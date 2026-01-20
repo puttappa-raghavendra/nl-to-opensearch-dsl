@@ -1,0 +1,49 @@
+version: '3.8'
+
+services:
+  nlp-query:
+    build:
+      context: .
+      target: production
+    ports:
+      - "8080:8080"
+    volumes:
+      # Mount models directory for easy model updates
+      - ./models/onnx:/app/models/onnx:ro
+      # Mount config for customization
+      - ./config:/app/config:ro
+    environment:
+      - NLP_CONFIG_DIR=/app/config
+      - NLP_MODELS_DIR=/app/models/onnx
+      - NLP_HOST=0.0.0.0
+      - NLP_PORT=8080
+      - NLP_WORKERS=1
+    deploy:
+      resources:
+        limits:
+          memory: 128M
+          cpus: '0.5'
+        reservations:
+          memory: 64M
+          cpus: '0.1'
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8080/health')"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 5s
+    restart: unless-stopped
+
+  nlp-query-dev:
+    build:
+      context: .
+      target: development
+    ports:
+      - "8081:8080"
+    volumes:
+      - .:/app
+    environment:
+      - NLP_CONFIG_DIR=/app/config
+      - NLP_MODELS_DIR=/app/models/onnx
+    profiles:
+      - dev
